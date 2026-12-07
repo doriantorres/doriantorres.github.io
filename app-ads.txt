@@ -1,1 +1,2 @@
 google.com, pub-2133064392099369, DIRECT, f08c47fec0942fa0
+tappx.com, na6de400c, RESELLER
